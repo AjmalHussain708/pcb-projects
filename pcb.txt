@@ -1,0 +1,12 @@
+Plotted to 'C:\Users\Dell\Desktop\college\kikad\BJTAstableMultivibratorPCB\BJTAstableMultivibratorPCB-F_Cu.gbr'.
+Plotted to 'C:\Users\Dell\Desktop\college\kikad\BJTAstableMultivibratorPCB\BJTAstableMultivibratorPCB-B_Cu.gbr'.
+Plotted to 'C:\Users\Dell\Desktop\college\kikad\BJTAstableMultivibratorPCB\BJTAstableMultivibratorPCB-F_Paste.gbr'.
+Plotted to 'C:\Users\Dell\Desktop\college\kikad\BJTAstableMultivibratorPCB\BJTAstableMultivibratorPCB-B_Paste.gbr'.
+Plotted to 'C:\Users\Dell\Desktop\college\kikad\BJTAstableMultivibratorPCB\BJTAstableMultivibratorPCB-F_Silkscreen.gbr'.
+Plotted to 'C:\Users\Dell\Desktop\college\kikad\BJTAstableMultivibratorPCB\BJTAstableMultivibratorPCB-B_Silkscreen.gbr'.
+Plotted to 'C:\Users\Dell\Desktop\college\kikad\BJTAstableMultivibratorPCB\BJTAstableMultivibratorPCB-F_Mask.gbr'.
+Plotted to 'C:\Users\Dell\Desktop\college\kikad\BJTAstableMultivibratorPCB\BJTAstableMultivibratorPCB-B_Mask.gbr'.
+Plotted to 'C:\Users\Dell\Desktop\college\kikad\BJTAstableMultivibratorPCB\BJTAstableMultivibratorPCB-Edge_Cuts.gbr'.
+Created Gerber job file 'C:\Users\Dell\Desktop\college\kikad\BJTAstableMultivibratorPCB\BJTAstableMultivibratorPCB-job.gbrjob'.
+Info: Done.
+Info: Done.
